@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Weekly Timetable</title>
+<style>
+  /* ---------- GLOBAL STYLE ---------- */
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Roboto, sans-serif;
+    background: linear-gradient(135deg, #f3f0ff, #dbeeff);
+    color: #222;
+  }
+
+  header {
+    text-align: center;
+    padding: 25px 10px;
+    background: linear-gradient(90deg, #2196f3, #673ab7);
+    color: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  }
+
+  header h1 {
+    font-size: 28px;
+    margin: 0;
+    font-weight: 700;
+  }
+
+  header p {
+    margin: 5px 0 0;
+    font-size: 15px;
+    opacity: 0.9;
+  }
+
+  /* ---------- TABLE CONTAINER ---------- */
+  .table-container {
+    width: 100%;
+    overflow-x: auto;
+    padding: 20px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    text-align: center;
+    background: rgba(255,255,255,0.85);
+    border-radius: 14px;
+    backdrop-filter: blur(6px);
+    min-width: 900px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  }
+
+  th {
+    background: linear-gradient(90deg, #42a5f5, #7e57c2);
+    color: white;
+    padding: 14px;
+    font-size: 15px;
+    letter-spacing: 0.3px;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+  }
+
+  td {
+    padding: 12px;
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+    transition: all 0.2s ease;
+    border-right: 1px solid rgba(0,0,0,0.05);
+  }
+
+  td:hover {
+    background: rgba(103,58,183,0.08);
+    transform: scale(1.02);
+  }
+
+  .time-col {
+    background: #ede7f6;
+    font-weight: 600;
+    color: #3f51b5;
+  }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 768px) {
+    header h1 {
+      font-size: 23px;
+    }
+    table {
+      font-size: 13px;
+      min-width: 750px;
+    }
+    th, td {
+      padding: 9px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    header h1 {
+      font-size: 20px;
+    }
+    header p {
+      font-size: 13px;
+    }
+    table {
+      font-size: 12px;
+      min-width: 620px;
+    }
+    th, td {
+      padding: 6px;
+    }
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer {
+    text-align: center;
+    background: linear-gradient(90deg, #2196f3, #673ab7);
+    color: white;
+    padding: 15px;
+    font-size: 14px;
+    margin-top: 40px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Personal Weekly Timetable</h1>
+  <p>Gloria Obeng</p>
+</header>
+
+<div class="table-container">
+  <table>
+    <tr>
+      <th>Time</th>
+      <th>Monday</th>
+      <th>Tuesday</th>
+      <th>Wednesday</th>
+      <th>Thursday</th>
+      <th>Friday</th>
+      <th>Saturday</th>
+      <th>Sunday</th>
+    </tr>
+
+    <tr>
+      <td class="time-col">6:00 AM – 7:00 AM</td>
+      <td>Morning Exercise</td>
+      <td>Morning Exercise</td>
+      <td>Morning Walk</td>
+      <td>Stretch & Meditation</td>
+      <td>Jogging</td>
+      <td>Music & Stretching</td>
+      <td>Wake Up & Freshen Up</td>
+    </tr>
+
+    <tr>
+      <td class="time-col">7:00 AM – 8:00 AM</td>
+      <td>Breakfast</td>
+      <td>Breakfast</td>
+      <td>Breakfast</td>
+      <td>Breakfast</td>
+      <td>Breakfast</td>
+      <td>Breakfast</td>
+      <td>Breakfast</td>
+    </tr>
+
+    <tr>
+      <td class="time-col">8:00 AM – 10:00 AM</td>
+      <td>Geography</td>
+      <td>English Class</td>
+      <td>Science</td>
+      <td>Elective ICT</td>
+      <td>Social Studies</td>
+      <td>Elective Mathematics</td>
+      <td>Assignments & Past Questions</td>
+    </tr>
+
+    <tr>
+      <td class="time-col">10:00 AM – 12:00 PM</td>
+      <td>Economics</td>
+      <td>Assignments</td>
+      <td>Library</td>
+      <td>Class Project</td>
+      <td>Revision</td>
+      <td>Movies / Entertainment</td>
+      <td>Revision on Core Subjects</td>
+    </tr>
+
+    <tr>
+      <td class="time-col">12:00 PM – 1:00 PM</td>
+      <td>Lunch</td>
+      <td>Lunch</td>
+      <td>Lunch</td>
+      <td>Lunch</td>
+      <td>Lunch</td>
+      <td>Lunch & Fun Talk</td>
+      <td>Lunch</td>
+    </tr>
+
+    <tr>
+      <td class="time-col">1:00 PM – 3:00 PM</td>
+      <td>Science Class</td>
+      <td>Elective ICT Practical</td>
+      <td>Social Studies</td>
+      <td>Mathematics</td>
+      <td>English</td>
+      <td>Sports / Drama Rehearsals</td>
+      <td>Continue Past Questions</td>
+    </tr>
+
+    <tr>
+      <td class="time-col">3:00 PM – 5:00 PM</td>
+      <td>Games / Sports</td>
+      <td>Sports</td>
+      <td>Library</td>
+      <td>Group Study</td>
+      <td>Games</td>
+      <td>Leisure Time / Campus Tour</td>
+      <td>Group Discussion</td>
+    </tr>
+
+    <tr>
+      <td class="time-col">6:00 PM – 7:00 PM</td>
+      <td>Dinner</td>
+      <td>Dinner</td>
+      <td>Dinner</td>
+      <td>Dinner</td>
+      <td>Dinner</td>
+      <td>Dinner</td>
+      <td>Dinner</td>
+    </tr>
+
+    <tr>
+      <td class="time-col">7:00 PM – 9:00 PM</td>
+      <td>Homework</td>
+      <td>Assignments</td>
+      <td>Study</td>
+      <td>Study</td>
+      <td>Revision</td>
+      <td>Movie Night / Chill</td>
+      <td>Prepare for Monday Lessons</td>
+    </tr>
+
+    <tr>
+      <td class="time-col">9:00 PM – 10:00 PM</td>
+      <td>Reflection / Prayer</td>
+      <td>Reflection / Prayer</td>
+      <td>Reflection / Prayer</td>
+      <td>Reflection / Prayer</td>
+      <td>Reflection / Prayer</td>
+      <td>Rest</td>
+      <td>Rest</td>
+    </tr>
+
+  </table>
+</div>
+
+<footer>
+  <p>Designed by Nanaawusiitech Solutions Limited | © 2025 Personal Timetable</p>
+</footer>
+
+</body>
+</html>
